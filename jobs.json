@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-11-22",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-11-22",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,78 @@
   }
  },
  "jobs": [
+  {
+   "title": "Individual Consultants for the development of the WASH Emergency Response Roster for deployment to various locations in Mozambique (Open to Mozambican nationals only)",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795971642416",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "Energy Engineer, Kiribati",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795850270451",
+   "deadline": "2026-12-04",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "Senior Renewable Energy Engineer, Amman",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795953642710",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "WASH ADVISOR, ADEN, YEMEN",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795928512176",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "WatHab Energy Project Manager, Beirut",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795842091663",
+   "deadline": "2026-12-10",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "E T Consultant - Coastal Infrastructure Engineer, New Delhi",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795842068853",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "WASH Officer, Maiduguri, Nigeria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795798843261",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
+  {
+   "title": "Health Project Manager, Gaza, Palestine",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795755693218",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
   {
    "title": "Associate Platform Engineer",
    "info": "via unvacancies · engineering",
