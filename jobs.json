@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -1679,15 +1679,6 @@
    "deadline": "",
    "fit": "High",
    "found": "2026-10-26",
-   "status": "open"
-  },
-  {
-   "title": "IG Lead Quality Assurance Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-quality-assurance-engineer-36834058",
-   "deadline": "2026-10-29",
-   "fit": "High",
-   "found": "2026-10-24",
    "status": "open"
   },
   {
