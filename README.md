@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**206 open jobs** · updated 2026-11-30 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**207 open jobs** · updated 2026-11-30 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -22,6 +22,7 @@
 | [Energy Engineer, Kiribati](https://unjobs.org/vacancies/1795850270451) 🆕 | via UNjobs · construction | 2026-12-04 | 🔴 4 days | 🟢 High |
 | [Charging Infrastructure & Transport Data Consultant](https://unvacancies.org/jobs/charging-infrastructure-transport-data-consultant-P-289005) | via unvacancies · engineering | 2026-12-04 | 🔴 4 days | 🟢 High |
 | [Programme Manager, Energy & Investment Planning](https://unvacancies.org/jobs/programme-manager-energy-and-investment-planning-OPS-5284) | via unvacancies · UNOPS | 2026-12-04 | 🔴 4 days | 🟢 High |
+| [Civil Engineer, Mahajanga](https://unjobs.org/vacancies/1796025670767) 🆕 | via UNjobs · construction | 2026-12-05 | 🔴 5 days | 🟢 High |
 | [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) | via ReliefWeb · shelter | 2026-12-05 | 🔴 5 days | 🟢 High |
 | [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) | via ReliefWeb · shelter | 2026-12-05 | 🔴 5 days | 🟢 High |
 | [AI Platform Engineer](https://reliefweb.int/job/4233231/ai-platform-engineer) | via ReliefWeb · engineer | 2026-12-08 | 8 days | 🟢 High |
