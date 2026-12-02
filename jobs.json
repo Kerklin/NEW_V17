@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,51 @@
   }
  },
  "jobs": [
+  {
+   "title": "Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240424/mechanical-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
+   "deadline": "2026-12-08",
+   "fit": "Medium",
+   "found": "2026-12-02",
+   "status": "open"
+  },
+  {
+   "title": "Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
+   "deadline": "2026-12-08",
+   "fit": "Medium",
+   "found": "2026-12-02",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Transactional)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-transactional-OPS-5352",
+   "deadline": "2026-12-05",
+   "fit": "Medium",
+   "found": "2026-12-02",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Senior Associate Engineer",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/construction-management-senior-associate-engineer-OPS-4972",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-02",
+   "status": "open"
+  },
+  {
+   "title": "Civil Engineer",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5382",
+   "deadline": "2026-12-05",
+   "fit": "High",
+   "found": "2026-12-02",
+   "status": "open"
+  },
   {
    "title": "VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina",
    "info": "via UNjobs · Bosnia and Herzegovina",
@@ -2087,15 +2132,6 @@
    "status": "open"
   },
   {
-   "title": "Field Engineer Consultant – IOM READY FSM, RMI, ROP",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/consultant-field-engineer-ready-OM-23679",
-   "deadline": "2026-11-01",
-   "fit": "High",
-   "found": "2026-10-19",
-   "status": "open"
-  },
-  {
    "title": "Structural Engineer",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792411235453",
@@ -2217,15 +2253,6 @@
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792126888482",
    "deadline": "",
-   "fit": "High",
-   "found": "2026-10-16",
-   "status": "open"
-  },
-  {
-   "title": "ICT Project Manager",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/ict-project-manager-OPS-4761",
-   "deadline": "2026-11-01",
    "fit": "High",
    "found": "2026-10-16",
    "status": "open"
