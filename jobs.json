@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-11-27",
-    "muted": "2026-11-27T3"
+    "last_ok": "2026-12-03",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-11-29",
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-11-27",
+    "last_ok": "2026-12-03",
     "muted": ""
    }
   }
@@ -1961,24 +1961,6 @@
    "status": "open"
   },
   {
-   "title": "Mid-Level Data Integration Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/mid-level-data-integration-engineer-21273377",
-   "deadline": "2026-11-02",
-   "fit": "Medium",
-   "found": "2026-10-22",
-   "status": "open"
-  },
-  {
-   "title": "National Project Officer – Construction Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/national-project-officer-construction-engineer-OM-23633",
-   "deadline": "2026-11-02",
-   "fit": "Medium",
-   "found": "2026-10-22",
-   "status": "open"
-  },
-  {
    "title": "Construction Management Engineer",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-4927",
@@ -2056,24 +2038,6 @@
    "link": "https://unjobs.org/vacancies/1792558903984",
    "deadline": "",
    "fit": "High",
-   "found": "2026-10-21",
-   "status": "open"
-  },
-  {
-   "title": "Telecommunications/ Network Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/telecommunications-network-engineer-internally-for-unrwa-staff-only-A-286364",
-   "deadline": "2026-11-02",
-   "fit": "Medium",
-   "found": "2026-10-21",
-   "status": "open"
-  },
-  {
-   "title": "Assistant Architect Design",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/assistant-architect-design-A-286594",
-   "deadline": "2026-11-02",
-   "fit": "Medium",
    "found": "2026-10-21",
    "status": "open"
   },
