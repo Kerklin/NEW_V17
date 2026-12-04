@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-02",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-02",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,60 @@
   }
  },
  "jobs": [
+  {
+   "title": "Infrastructure Lead",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4241430/infrastructure-lead",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "WASH Officer",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240931/wash-officer",
+   "deadline": "2026-12-07",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "WASH and Shelter Programme Development Manager Nigeria Maiduguri",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri",
+   "deadline": "2027-05-31",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5435",
+   "deadline": "2026-12-09",
+   "fit": "Medium",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5407",
+   "deadline": "2026-12-05",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Associate Engineer",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214",
+   "deadline": "2026-12-17",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
   {
    "title": "Applied AI Engineer, Programs",
    "info": "via ReliefWeb · engineer",
