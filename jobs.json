@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Program Assistant (WASH and Infrastructure)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure",
+   "deadline": "2026-12-10",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Sustainable and Resilient Housing Expert",
+   "info": "via unvacancies · UN-Habitat",
+   "link": "https://unvacancies.org/jobs/sustainable-and-resilient-housing-expert-t-289120",
+   "deadline": "2026-12-08",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
   {
    "title": "Infrastructure Lead",
    "info": "via ReliefWeb · infrastructure",

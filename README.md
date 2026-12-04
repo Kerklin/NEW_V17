@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**209 open jobs** · updated 2026-12-04 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
+**211 open jobs** · updated 2026-12-04 · checks every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -18,9 +18,11 @@
 | [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) | via ReliefWeb · shelter | 2026-12-05 | 🔴 1 days | 🟢 High |
 | [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) | via ReliefWeb · shelter | 2026-12-05 | 🔴 1 days | 🟢 High |
 | [WASH Officer](https://reliefweb.int/job/4240931/wash-officer) 🆕 | via ReliefWeb · infrastructure | 2026-12-07 | 🔴 3 days | 🟢 High |
+| [Sustainable and Resilient Housing Expert](https://unvacancies.org/jobs/sustainable-and-resilient-housing-expert-t-289120) 🆕 | via unvacancies · UN-Habitat | 2026-12-08 | 🔴 4 days | 🟢 High |
 | [AI Platform Engineer](https://reliefweb.int/job/4233231/ai-platform-engineer) | via ReliefWeb · engineer | 2026-12-08 | 🔴 4 days | 🟢 High |
 | [Rwanda Construction Quality Assurance and Quality Check Engineer (Fixed-Term)](https://reliefweb.int/job/4228835/rwanda-construction-quality-assurance-and-quality-check-engineer-fixed-term) | via ReliefWeb · engineer | 2026-12-08 | 🔴 4 days | 🟢 High |
 | [ET Consultant, Investment Analyst, Infrastructure](https://unvacancies.org/jobs/e-t-consultant-investment-analyst-infrastructure-panama-WB-39616) | via unvacancies · engineering | 2026-12-09 | 🔴 5 days | 🟢 High |
+| [Program Assistant (WASH and Infrastructure)](https://reliefweb.int/job/4241462/program-assistant-wash-and-infrastructure) 🆕 | via ReliefWeb · shelter | 2026-12-10 | 🔴 6 days | 🟢 High |
 | [WatHab Energy Project Manager, Beirut](https://unjobs.org/vacancies/1795842091663) | via UNjobs · construction | 2026-12-10 | 🔴 6 days | 🟢 High |
 | [ET Consultant – Infrastructure Investment](https://unvacancies.org/jobs/e-t-consultant-infrastructure-investment-WB-39626) | via unvacancies · engineering | 2026-12-10 | 🔴 6 days | 🟢 High |
 | [Protection from Violence Project Manager South-Central Syria](https://reliefweb.int/job/4240123/protection-violence-project-manager-south-central-syria) | via ReliefWeb · shelter | 2026-12-10 | 🔴 6 days | 🟢 High |
