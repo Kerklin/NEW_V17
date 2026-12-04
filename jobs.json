@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-11-30",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,42 @@
   }
  },
  "jobs": [
+  {
+   "title": "Applied AI Engineer, Programs",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4241253/applied-ai-engineer-programs",
+   "deadline": "2027-02-28",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Civil Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796320846658",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Shelter & WASH Technical Officer Ukraine Dnipro",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796317236701",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure), Luanda",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796306470457",
+   "deadline": "2026-12-05",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
   {
    "title": "Mechanical Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
    "info": "via ReliefWeb · infrastructure",
@@ -1565,15 +1601,6 @@
    "status": "open"
   },
   {
-   "title": "Civil Engineer, Tripoli",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793365860777",
-   "deadline": "2026-11-03",
-   "fit": "Low",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/civil-engineer-OPS-4953",
@@ -1835,15 +1862,6 @@
    "status": "open"
   },
   {
-   "title": "Cities and Climate Change Consultant – Multilevel Climate Action and Housing",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-climate-action-and-housing-t-287020",
-   "deadline": "2026-11-03",
-   "fit": "High",
-   "found": "2026-10-24",
-   "status": "open"
-  },
-  {
    "title": "Shelter & Wash Project Manager Chad Iriba (national only)",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792774853017",
@@ -1929,24 +1947,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/senior-ai-engineer-ict-AO-37690",
    "deadline": "2026-11-05",
-   "fit": "High",
-   "found": "2026-10-22",
-   "status": "open"
-  },
-  {
-   "title": "Assistant Architect Design (Architectural Modeling & 3D Visualization)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/assistant-architect-design-architectural-modeling-3d-visualization-A-286585",
-   "deadline": "2026-11-03",
-   "fit": "Medium",
-   "found": "2026-10-22",
-   "status": "open"
-  },
-  {
-   "title": "Platform Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/platform-engineer-WB-38774",
-   "deadline": "2026-11-03",
    "fit": "High",
    "found": "2026-10-22",
    "status": "open"
