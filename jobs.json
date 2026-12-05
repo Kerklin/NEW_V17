@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,33 @@
   }
  },
  "jobs": [
+  {
+   "title": "Construction Engineer (NO-2), TA (7 months), #139597, Bujumbura, Burundi-ESAR (Open to Burundi Nationals Only)",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796403653387",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-05",
+   "status": "open"
+  },
+  {
+   "title": "Shelter and Settlement Technical Assistant DR Congo Bunia",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796403637857",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-05",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure), Kyiv",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796385669482",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-05",
+   "status": "open"
+  },
   {
    "title": "Program Assistant (WASH and Infrastructure)",
    "info": "via ReliefWeb · shelter",
@@ -2019,15 +2046,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/senior-ai-engineer-ict-AO-37690",
    "deadline": "2026-11-05",
-   "fit": "High",
-   "found": "2026-10-22",
-   "status": "open"
-  },
-  {
-   "title": "IC-Technical Engineer (Thai National Only)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/ic-technical-engineer-thai-national-only-IC-50921",
-   "deadline": "2026-11-04",
    "fit": "High",
    "found": "2026-10-22",
    "status": "open"
