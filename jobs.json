@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,60 @@
   }
  },
  "jobs": [
+  {
+   "title": "Construction Engineer, TA (364 days)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-engineer-no-2-ta-364-days-00139638-cox-s-bazaar-bangladesh-apr-F-597432",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "title": "CON 2026 068 | Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "title": "Telecommunications/ Network Engineer – For internal candidates only",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/telecommunications-network-engineer-for-internal-candidates-only-A-289491",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "found": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "title": "Cloud Infrastructure Services Team Lead",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/cloud-infrastructure-services-team-lead-p4-98061617",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "title": "Construction Technician",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-technician-N-289864",
+   "deadline": "2026-12-12",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "title": "Consultant Type A: WASH Field Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/consultant-type-a-wash-field-engineer-OM-24455",
+   "deadline": "2026-12-12",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
   {
    "title": "WASH Technical Lead for Ukraine",
    "info": "via ReliefWeb · infrastructure",
@@ -1700,15 +1754,6 @@
    "status": "open"
   },
   {
-   "title": "Biomedical Engineer",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793419278992",
-   "deadline": "2026-11-08",
-   "fit": "Medium",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793419279266",
@@ -1803,24 +1848,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568",
    "deadline": "2026-11-11",
-   "fit": "High",
-   "found": "2026-10-28",
-   "status": "open"
-  },
-  {
-   "title": "CfA 23-10/26 Field Engineer, Solidarity Fund",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/cfa-23-10-26-field-engineer-solidarity-fund-OM-23794",
-   "deadline": "2026-11-08",
-   "fit": "High",
-   "found": "2026-10-28",
-   "status": "open"
-  },
-  {
-   "title": "CfA 22-10/26 Senior Engineer, Solidarity Fund",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/cfa-22-10-26-senior-engineer-solidarity-fund-OM-23791",
-   "deadline": "2026-11-08",
    "fit": "High",
    "found": "2026-10-28",
    "status": "open"
