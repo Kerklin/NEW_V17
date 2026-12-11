@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,69 @@
   }
  },
  "jobs": [
+  {
+   "title": "Oficial WASH Shelter & Infrastructure - Maracaibo",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242207/oficial-wash-shelter-infrastructure-maracaibo",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Field Project Manager - SNFI",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242105/field-project-manager-snfi",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242014/oficial-wasi-wash-shelter-infrastructure-la-guaira",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Field Engineer - SNFI",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241977/field-engineer-snfi",
+   "deadline": "2026-12-14",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager – AICED",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241955/project-manager-aiced",
+   "deadline": "2026-12-23",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager, UZHF (Re-advertisement)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4241950/project-manager-uzhf-re-advertisement",
+   "deadline": "2026-12-21",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
   {
    "title": "Construction Engineer, TA (364 days)",
    "info": "via unvacancies · engineering",
@@ -1574,15 +1637,6 @@
    "status": "open"
   },
   {
-   "title": "Field Engineer Consultant, Hyderabad, Pakistan, Education, 14 Months, Office based (With Travel), Nationals Only",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/field-engineer-consultant-hyderabad-pakistan-education-14-months-office-based-with-travel-nationals-F-596783",
-   "deadline": "2026-11-10",
-   "fit": "High",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
    "title": "ICT Senior Analyst – ICT Project Management (Data Architect)",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/ict-senior-analyst-ict-project-management-data-architect-OPS-4950",
@@ -1696,15 +1750,6 @@
    "link": "https://unvacancies.org/jobs/mechanical-engineer-OPS-5058",
    "deadline": "2026-11-17",
    "fit": "Medium",
-   "found": "2026-11-05",
-   "status": "open"
-  },
-  {
-   "title": "Deputy Director, Infrastructure & Project Management (a.i)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/deputy-director-infrastructure-project-management-a-i-OPS-5041",
-   "deadline": "2026-11-10",
-   "fit": "High",
    "found": "2026-11-05",
    "status": "open"
   },
@@ -1832,15 +1877,6 @@
    "deadline": "2026-11-12",
    "fit": "High",
    "found": "2026-10-29",
-   "status": "open"
-  },
-  {
-   "title": "Housing Economist",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/housing-economist-t-286992",
-   "deadline": "2026-11-10",
-   "fit": "High",
-   "found": "2026-10-28",
    "status": "open"
   },
   {
