@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-06",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-06",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,105 @@
   }
  },
  "jobs": [
+  {
+   "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Facilities Management Assistant",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4242403/facilities-management-assistant",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Civil / Construction Management Engineer",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4242396/civil-construction-management-engineer",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Roving Technical WASH Officer, Oslo",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796965270811",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Senior Shelter Assistant, Homs, Syria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796965945869",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Technical Assistance Engineer, Addis Ababa",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796965250392",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Transactional), Kinshasa",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796918471256",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Infrastructure Project Manager",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796878890548",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Lead Architect, Home Based",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796896864166",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Process Engineer, Burnaby, Canada",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796878856771",
+   "deadline": "",
+   "fit": "Low",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "WASH & Infrastructure Assistant, Elobeid, Sudan",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796706074287",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
   {
    "title": "Oficial WASH Shelter & Infrastructure - Maracaibo",
    "info": "via ReliefWeb · shelter",
