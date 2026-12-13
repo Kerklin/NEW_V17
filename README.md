@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**215 open jobs** · updated 2026-12-13 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**219 open jobs** · updated 2026-12-13 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -11,14 +11,17 @@
 | [Field Engineer - SNFI](https://reliefweb.int/job/4241977/field-engineer-snfi) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 1 days | 🟢 High |
 | [Senior Project Manager (Implementation)](https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5463) | via unvacancies · UNOPS | 2026-12-14 | 🔴 1 days | 🟢 High |
 | [Shelter and WASH Specialist Lebanon](https://reliefweb.int/job/4239449/shelter-and-wash-specialist-lebanon) | via ReliefWeb · infrastructure | 2026-12-14 | 🔴 1 days | 🟢 High |
+| [Lead Architect](https://unvacancies.org/jobs/lead-architect-OPS-5495) 🆕 | via unvacancies · engineering | 2026-12-15 | 🔴 2 days | 🟢 High |
 | [Project Manager (Transactional), Kinshasa](https://unjobs.org/vacancies/1796918471256) 🆕 | via UNjobs · construction | 2026-12-15 | 🔴 2 days | 🟢 High |
 | [Field Project Manager - SNFI](https://reliefweb.int/job/4242105/field-project-manager-snfi) 🆕 | via ReliefWeb · shelter | 2026-12-15 | 🔴 2 days | 🟢 High |
 | [Construction Engineer, TA (364 days)](https://unvacancies.org/jobs/construction-engineer-no-2-ta-364-days-00139638-cox-s-bazaar-bangladesh-apr-F-597432) | via unvacancies · engineering | 2026-12-15 | 🔴 2 days | 🟢 High |
 | [Infrastructure Lead](https://reliefweb.int/job/4241430/infrastructure-lead) | via ReliefWeb · infrastructure | 2026-12-15 | 🔴 2 days | 🟢 High |
 | [Construction Management Senior Associate Engineer](https://unvacancies.org/jobs/construction-management-senior-associate-engineer-OPS-4972) | via unvacancies · UNOPS | 2026-12-15 | 🔴 2 days | 🟢 High |
 | [Programme Manager Ukraine](https://reliefweb.int/job/4238714/programme-manager-ukraine) | via ReliefWeb · shelter | 2026-12-15 | 🔴 2 days | 🟢 High |
+| [Construction Management Associate Engineer](https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5529) 🆕 | via unvacancies · engineering | 2026-12-16 | 🔴 3 days | 🟢 High |
 | [Construction Management Associate Engineer](https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214) | via unvacancies · UNOPS | 2026-12-17 | 🔴 4 days | 🟢 High |
 | [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · infrastructure | 2026-12-17 | 🔴 4 days | 🟢 High |
+| [National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors](https://unvacancies.org/jobs/national-coordinator-for-tracking-of-disaster-losses-and-damages-in-critical-infrastructure-sectors-N-290067) 🆕 | via unvacancies · engineering | 2026-12-18 | 🔴 5 days | 🟢 High |
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) 🆕 | via ReliefWeb · shelter | 2026-12-20 | 🔴 7 days | 🟢 High |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) | via unvacancies · engineering | 2026-12-20 | 🔴 7 days | 🟢 High |
 | [Cloud Infrastructure Services Team Lead](https://unvacancies.org/jobs/cloud-infrastructure-services-team-lead-p4-98061617) | via unvacancies · engineering | 2026-12-20 | 🔴 7 days | 🟢 High |
@@ -29,6 +32,7 @@
 | [WASH Technical Lead for Ukraine](https://reliefweb.int/job/4241749/wash-technical-lead-ukraine) | via ReliefWeb · infrastructure | 2026-12-31 | 18 days | 🟢 High |
 | [Site Engineer (Civil)](https://unvacancies.org/jobs/site-engineer-civil-OPS-5340) | via unvacancies · UNOPS | 2026-12-31 | 18 days | 🟢 High |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 18 days | 🟢 High |
+| [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) 🆕 | via unvacancies · engineering | 2027-01-06 | 24 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 28 days | 🟢 High |
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 49 days | 🟢 High |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 77 days | 🟢 High |

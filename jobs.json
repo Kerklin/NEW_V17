@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,42 @@
   }
  },
  "jobs": [
+  {
+   "title": "Construction Management Associate Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5529",
+   "deadline": "2026-12-16",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Lead Architect",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/lead-architect-OPS-5495",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/national-coordinator-for-tracking-of-disaster-losses-and-damages-in-critical-infrastructure-sectors-N-290067",
+   "deadline": "2026-12-18",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Senior AI Solutions Engineer (Lead Applied AI Officer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739",
+   "deadline": "2027-01-06",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
   {
    "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure",
    "info": "via ReliefWeb · engineer",
