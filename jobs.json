@@ -6,7 +6,7 @@
     "muted": "2026-12-14T3"
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-15",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-08",
+    "last_ok": "2026-12-15",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,33 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Civil Engineer",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242288/senior-civil-engineer",
+   "deadline": "2026-12-17",
+   "fit": "High",
+   "found": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "title": "Cybersecurity and Cloud Infrastructure Specialist",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist",
+   "deadline": "2027-03-11",
+   "fit": "High",
+   "found": "2026-12-15",
+   "status": "open"
+  },
+  {
+   "title": "Physical Infrastructure Program Specialist",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist",
+   "deadline": "2027-01-15",
+   "fit": "Medium",
+   "found": "2026-12-15",
+   "status": "open"
+  },
   {
    "title": "Construction Management Associate Engineer",
    "info": "via unvacancies · engineering",
@@ -1868,24 +1895,6 @@
    "deadline": "2026-11-17",
    "fit": "Medium",
    "found": "2026-11-05",
-   "status": "open"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4924",
-   "deadline": "2026-11-14",
-   "fit": "High",
-   "found": "2026-11-02",
-   "status": "open"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure)",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793534475645",
-   "deadline": "2026-11-14",
-   "fit": "High",
-   "found": "2026-11-02",
    "status": "open"
   },
   {
