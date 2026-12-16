@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-16",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-16",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,51 @@
   }
  },
  "jobs": [
+  {
+   "title": "WASH Coordinator (Nationals Only)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4243062/wash-coordinator-nationals-only",
+   "deadline": "2027-01-16",
+   "fit": "High",
+   "found": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "title": "FSL Technical Assistant (Infrastructure Rehabilitation)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242916/fsl-technical-assistant-infrastructure-rehabilitation",
+   "deadline": "2026-12-22",
+   "fit": "High",
+   "found": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "title": "ICLA Project Manager North West Syria",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria",
+   "deadline": "2027-01-06",
+   "fit": "High",
+   "found": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "title": "Housing, Land and Property Technical Working Group Coordinator Syria Damascus",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus",
+   "deadline": "2027-01-05",
+   "fit": "Medium",
+   "found": "2026-12-16",
+   "status": "open"
+  },
+  {
+   "title": "Site Engineer Assistant",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4242468/site-engineer-assistant",
+   "deadline": "2027-01-10",
+   "fit": "Medium",
+   "found": "2026-12-16",
+   "status": "open"
+  },
   {
    "title": "Senior Civil Engineer",
    "info": "via ReliefWeb · infrastructure",
