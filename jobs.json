@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-16",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-16",
     "muted": ""
    }
   }
@@ -1632,15 +1632,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/senior-director-infrastructure-OPS-5070",
    "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-12",
-   "status": "open"
-  },
-  {
-   "title": "Lead Architect",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/lead-architect-OPS-5145",
-   "deadline": "2026-11-15",
    "fit": "High",
    "found": "2026-11-12",
    "status": "open"
