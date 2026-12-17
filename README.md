@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**226 open jobs** · updated 2026-12-17 · checks every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
+**231 open jobs** · updated 2026-12-17 · checks every 5 minutes · sources working today: 8 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -12,6 +12,7 @@
 | [Construction Management Associate Engineer](https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214) | via unvacancies · UNOPS | 2026-12-17 | 🔴 0 days | 🟢 High |
 | [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · infrastructure | 2026-12-17 | 🔴 0 days | 🟢 High |
 | [National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors](https://unvacancies.org/jobs/national-coordinator-for-tracking-of-disaster-losses-and-damages-in-critical-infrastructure-sectors-N-290067) | via unvacancies · engineering | 2026-12-18 | 🔴 1 days | 🟢 High |
+| [Associate Civil Engineer](https://unvacancies.org/jobs/associate-civil-engineer-OPS-5566) 🆕 | via unvacancies · engineering | 2026-12-20 | 🔴 3 days | 🟢 High |
 | [Associate Civil Engineer, Kabul](https://unjobs.org/vacancies/1797415269205) 🆕 | via UNjobs · construction | 2026-12-20 | 🔴 3 days | 🟢 High |
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) | via ReliefWeb · shelter | 2026-12-20 | 🔴 3 days | 🟢 High |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) | via unvacancies · engineering | 2026-12-20 | 🔴 3 days | 🟢 High |
@@ -21,13 +22,16 @@
 | [FSL Technical Assistant (Infrastructure Rehabilitation)](https://reliefweb.int/job/4242916/fsl-technical-assistant-infrastructure-rehabilitation) 🆕 | via ReliefWeb · shelter | 2026-12-22 | 🔴 5 days | 🟢 High |
 | [Project Manager – AICED](https://reliefweb.int/job/4241955/project-manager-aiced) | via ReliefWeb · shelter | 2026-12-23 | 🔴 6 days | 🟢 High |
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) 🆕 | via ReliefWeb · shelter | 2026-12-27 | 10 days | 🟢 High |
+| [ET Consultant (AI Solutions Engineer)](https://unvacancies.org/jobs/e-t-consultant-ai-solutions-engineer-WB-39805) 🆕 | via unvacancies · engineering | 2026-12-29 | 12 days | 🟢 High |
 | [Civil / Construction Management Engineer](https://reliefweb.int/job/4242396/civil-construction-management-engineer) | via ReliefWeb · engineer | 2026-12-31 | 14 days | 🟢 High |
 | [WASH Technical Lead for Ukraine](https://reliefweb.int/job/4241749/wash-technical-lead-ukraine) | via ReliefWeb · infrastructure | 2026-12-31 | 14 days | 🟢 High |
 | [Site Engineer (Civil)](https://unvacancies.org/jobs/site-engineer-civil-OPS-5340) | via unvacancies · UNOPS | 2026-12-31 | 14 days | 🟢 High |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 14 days | 🟢 High |
+| [Consultant – Structural Engineer](https://unvacancies.org/jobs/consultant-structural-engineer-80183957) 🆕 | via unvacancies · engineering | 2027-01-05 | 19 days | 🟢 High |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) 🆕 | via ReliefWeb · shelter | 2027-01-06 | 20 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 20 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 24 days | 🟢 High |
+| [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) 🆕 | via ReliefWeb · construction | 2027-01-13 | 27 days | 🟢 High |
 | [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) 🆕 | via ReliefWeb · engineer | 2027-01-14 | 28 days | 🟢 High |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) 🆕 | via ReliefWeb · shelter | 2027-01-16 | 30 days | 🟢 High |
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 45 days | 🟢 High |
@@ -141,6 +145,7 @@
 | [Oficial WASH Shelter & Infrastructure - Maracaibo](https://reliefweb.int/job/4242207/oficial-wash-shelter-infrastructure-maracaibo) | via ReliefWeb · shelter | 2026-12-20 | 🔴 3 days | 🟡 Medium |
 | [Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira](https://reliefweb.int/job/4242014/oficial-wasi-wash-shelter-infrastructure-la-guaira) | via ReliefWeb · shelter | 2026-12-20 | 🔴 3 days | 🟡 Medium |
 | [Telecommunications/ Network Engineer – For internal candidates only](https://unvacancies.org/jobs/telecommunications-network-engineer-for-internal-candidates-only-A-289491) | via unvacancies · engineering | 2026-12-20 | 🔴 3 days | 🟡 Medium |
+| [WASH Engineer](https://unvacancies.org/jobs/wash-engineer-OPS-5557) 🆕 | via unvacancies · engineering | 2026-12-23 | 🔴 6 days | 🟡 Medium |
 | [Social Housing Policy and Strategy Consultant](https://reliefweb.int/job/4239800/social-housing-policy-and-strategy-consultant) | via ReliefWeb · shelter | 2026-12-30 | 13 days | 🟡 Medium |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · engineer | 2026-12-31 | 14 days | 🟡 Medium |
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · engineer | 2026-12-31 | 14 days | 🟡 Medium |

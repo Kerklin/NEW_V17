@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-14",
-    "muted": "2026-12-14T3"
+    "last_ok": "2026-12-17",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-15",
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-14",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,51 @@
   }
  },
  "jobs": [
+  {
+   "title": "Project Manager Syria",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4242776/project-manager-syria",
+   "deadline": "2027-01-13",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Associate Civil Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/associate-civil-engineer-OPS-5566",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "WASH Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/wash-engineer-OPS-5557",
+   "deadline": "2026-12-23",
+   "fit": "Medium",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "ET Consultant (AI Solutions Engineer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/e-t-consultant-ai-solutions-engineer-WB-39805",
+   "deadline": "2026-12-29",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Consultant – Structural Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/consultant-structural-engineer-80183957",
+   "deadline": "2027-01-05",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
   {
    "title": "National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT",
    "info": "via ReliefWeb · shelter",
