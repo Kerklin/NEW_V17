@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**214 open jobs** · updated 2026-12-17 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**224 open jobs** · updated 2026-12-17 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -12,6 +12,7 @@
 | [Construction Management Associate Engineer](https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214) | via unvacancies · UNOPS | 2026-12-17 | 🔴 0 days | 🟢 High |
 | [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · infrastructure | 2026-12-17 | 🔴 0 days | 🟢 High |
 | [National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors](https://unvacancies.org/jobs/national-coordinator-for-tracking-of-disaster-losses-and-damages-in-critical-infrastructure-sectors-N-290067) | via unvacancies · engineering | 2026-12-18 | 🔴 1 days | 🟢 High |
+| [Associate Civil Engineer, Kabul](https://unjobs.org/vacancies/1797415269205) 🆕 | via UNjobs · construction | 2026-12-20 | 🔴 3 days | 🟢 High |
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) | via ReliefWeb · shelter | 2026-12-20 | 🔴 3 days | 🟢 High |
 | [CON 2026 068 \| Shelter and Social Infrastructure Consultant (Field Engineering)](https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438) | via unvacancies · engineering | 2026-12-20 | 🔴 3 days | 🟢 High |
 | [Cloud Infrastructure Services Team Lead](https://unvacancies.org/jobs/cloud-infrastructure-services-team-lead-p4-98061617) | via unvacancies · engineering | 2026-12-20 | 🔴 3 days | 🟢 High |
@@ -26,11 +27,15 @@
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) 🆕 | via ReliefWeb · shelter | 2027-01-06 | 20 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 20 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 24 days | 🟢 High |
+| [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) 🆕 | via ReliefWeb · engineer | 2027-01-14 | 28 days | 🟢 High |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) 🆕 | via ReliefWeb · shelter | 2027-01-16 | 30 days | 🟢 High |
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 45 days | 🟢 High |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 73 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) 🆕 | via ReliefWeb · infrastructure | 2027-03-11 | 84 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 165 days | 🟢 High |
+| [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [RF Infrastructure Specialist (French speaker), Barcelona, Spain](https://unjobs.org/vacancies/1797448286638) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Engineer, Cotabato, Philippines](https://unjobs.org/vacancies/1797397261204) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Roving Technical WASH Officer, Oslo](https://unjobs.org/vacancies/1796965270811) | via UNjobs · construction | – | check | 🟢 High |
 | [Senior Shelter Assistant, Homs, Syria](https://unjobs.org/vacancies/1796965945869) | via UNjobs · construction | – | check | 🟢 High |
 | [Technical Assistance Engineer, Addis Ababa](https://unjobs.org/vacancies/1796965250392) | via UNjobs · construction | – | check | 🟢 High |
@@ -141,6 +146,11 @@
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) 🆕 | via ReliefWeb · shelter | 2027-01-05 | 19 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) 🆕 | via ReliefWeb · shelter | 2027-01-10 | 24 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) 🆕 | via ReliefWeb · infrastructure | 2027-01-15 | 29 days | 🟡 Medium |
+| [WASH Officer (NO-2), FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1797440448413) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Engineer](https://unjobs.org/vacancies/1797436904870) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [WASH Engineer, Amman](https://unjobs.org/vacancies/1797379268344) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Construction Engineer, Cox's Bazaar, Bangladesh](https://unjobs.org/vacancies/1797354129461) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [WASH Coordinator, Kaga-Bandoro, Central African Republic](https://unjobs.org/vacancies/1797354040038) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Lead Architect, Home Based](https://unjobs.org/vacancies/1796896864166) | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH & Infrastructure Assistant, Elobeid, Sudan](https://unjobs.org/vacancies/1796706074287) | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH Assistant (two positions), Hodeida, Yemen](https://unjobs.org/vacancies/1796533261786) | via UNjobs · construction | – | check | 🟡 Medium |

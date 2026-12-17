@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-11",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,96 @@
   }
  },
  "jobs": [
+  {
+   "title": "Engineer - Cotabato (Filipino Nationals Only)",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only",
+   "deadline": "2027-01-14",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Manager Infrastructure Procurement and Logistics Delivery, Port Moresby",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797483680447",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "RF Infrastructure Specialist (French speaker), Barcelona, Spain",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797448286638",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "WASH Officer (NO-2), FT, #00139409, Kyiv, Ukraine",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797440448413",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797436904870",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Associate Civil Engineer, Kabul",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797415269205",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Engineer, Cotabato, Philippines",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797397261204",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "WASH Engineer, Amman",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797379268344",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "Construction Engineer, Cox's Bazaar, Bangladesh",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797354129461",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-17",
+   "status": "open"
+  },
+  {
+   "title": "WASH Coordinator, Kaga-Bandoro, Central African Republic",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797354040038",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-17",
+   "status": "open"
+  },
   {
    "title": "WASH Coordinator (Nationals Only)",
    "info": "via ReliefWeb · shelter",
