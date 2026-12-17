@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-16",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -1655,15 +1655,6 @@
    "status": "open"
   },
   {
-   "title": "Project Manager (EU CEF Programme)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/project-manager-eu-cef-programme-OPS-5083",
-   "deadline": "2026-11-16",
-   "fit": "High",
-   "found": "2026-11-12",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer (Quantity Surveying & Cost Estimation)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-quantity-surveying-cost-estimation-OPS-5103",
@@ -1709,55 +1700,10 @@
    "status": "open"
   },
   {
-   "title": "Biomedical Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/biomedical-engineer-OPS-4893",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "found": "2026-11-11",
-   "status": "open"
-  },
-  {
    "title": "Design Engineer",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/design-engineer-OPS-5053",
    "deadline": "2026-11-24",
-   "fit": "High",
-   "found": "2026-11-10",
-   "status": "open"
-  },
-  {
-   "title": "Mechanical Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/mechanical-engineer-OPS-4894",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "found": "2026-11-10",
-   "status": "open"
-  },
-  {
-   "title": "Quality Control Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/quality-control-engineer-OPS-5102",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "found": "2026-11-10",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Senior Associate Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-senior-associate-engineer-OPS-4886",
-   "deadline": "2026-11-16",
-   "fit": "High",
-   "found": "2026-11-10",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Lead Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-lead-engineer-OPS-4948",
-   "deadline": "2026-11-16",
    "fit": "High",
    "found": "2026-11-10",
    "status": "open"
@@ -2525,15 +2471,6 @@
    "deadline": "",
    "fit": "Medium",
    "found": "2026-10-16",
-   "status": "open"
-  },
-  {
-   "title": "Team Leader IT Infrastructure – ICTP",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/team-leader-it-infrastructure-74940957",
-   "deadline": "2026-11-16",
-   "fit": "Medium",
-   "found": "2026-10-15",
    "status": "open"
   },
   {
