@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    }
   }
@@ -1781,33 +1781,6 @@
    "status": "open"
   },
   {
-   "title": "Lead Biomedical Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/lead-biomedical-engineer-OPS-5131",
-   "deadline": "2026-11-17",
-   "fit": "High",
-   "found": "2026-11-13",
-   "status": "open"
-  },
-  {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5096",
-   "deadline": "2026-11-17",
-   "fit": "High",
-   "found": "2026-11-13",
-   "status": "open"
-  },
-  {
-   "title": "Project Manager (Infrastructure)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5162",
-   "deadline": "2026-11-17",
-   "fit": "High",
-   "found": "2026-11-13",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer (Quantity Surveying & Cost Estimation)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-quantity-surveying-cost-estimation-OPS-5103",
@@ -1907,24 +1880,6 @@
    "status": "open"
   },
   {
-   "title": "INTERNATIONAL only – Construction Engineer Consultant- Teraina and Tabuaeran, UNICEF Pacific Multi-Country Office – WASH, 7 months, Office based with trip",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/international-only-construction-engineer-consultant-teraina-and-tabuaeran-unicef-pacific-multi-count-F-596790",
-   "deadline": "2026-11-17",
-   "fit": "High",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
-   "title": "(Senior) Investment Officer, Infrastructure Europe",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-investment-officer-infrastructure-europe-WB-39273",
-   "deadline": "2026-11-17",
-   "fit": "High",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
    "title": "ICT Senior Analyst – ICT Project Management (Data Architect)",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/ict-senior-analyst-ict-project-management-data-architect-OPS-4950",
@@ -2015,24 +1970,6 @@
    "status": "open"
   },
   {
-   "title": "Mechanical Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/mechanical-engineer-OPS-5059",
-   "deadline": "2026-11-17",
-   "fit": "Medium",
-   "found": "2026-11-05",
-   "status": "open"
-  },
-  {
-   "title": "Mechanical Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/mechanical-engineer-OPS-5058",
-   "deadline": "2026-11-17",
-   "fit": "Medium",
-   "found": "2026-11-05",
-   "status": "open"
-  },
-  {
    "title": "Climate-Resilient Health Care Facilities, Cairo",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793577725467",
@@ -2083,15 +2020,6 @@
    "link": "https://unjobs.org/vacancies/1793422876156",
    "deadline": "",
    "fit": "High",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
-   "title": "Cryptography Evaluator Engineer, Redu, Belgium",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793365709954",
-   "deadline": "2026-11-17",
-   "fit": "Low",
    "found": "2026-11-01",
    "status": "open"
   },
