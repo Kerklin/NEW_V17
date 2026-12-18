@@ -19,7 +19,7 @@
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-17",
-    "muted": ""
+    "muted": "2026-12-18T3"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-18",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,60 @@
   }
  },
  "jobs": [
+  {
+   "title": "Shelter Associate, Aleppo, Syria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797570720157",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-18",
+   "status": "open"
+  },
+  {
+   "title": "Associate Shelter Cluster Coordinator, Mogadishu",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797570718721",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-18",
+   "status": "open"
+  },
+  {
+   "title": "EH Infrastructure Officer, Sokoto, Nigeria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797570277461",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-18",
+   "status": "open"
+  },
+  {
+   "title": "School Infrastructure Technical Adviser | PIE, Port Moresby",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797570090541",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-18",
+   "status": "open"
+  },
+  {
+   "title": "Project Engineer, Kampala",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797570058620",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-18",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager, Kampala",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797570055914",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-18",
+   "status": "open"
+  },
   {
    "title": "Project Manager Syria",
    "info": "via ReliefWeb · construction",

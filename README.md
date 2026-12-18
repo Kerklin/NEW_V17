@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**228 open jobs** · updated 2026-12-18 · checks every 5 minutes · sources working today: 5 of 12 · AI today: 0 of 130 requests
+**234 open jobs** · updated 2026-12-18 · checks every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -35,6 +35,11 @@
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 72 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 83 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 164 days | 🟢 High |
+| [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [EH Infrastructure Officer, Sokoto, Nigeria](https://unjobs.org/vacancies/1797570277461) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [School Infrastructure Technical Adviser \| PIE, Port Moresby](https://unjobs.org/vacancies/1797570090541) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Project Engineer, Kampala](https://unjobs.org/vacancies/1797570058620) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Project Manager, Kampala](https://unjobs.org/vacancies/1797570055914) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Manager Infrastructure Procurement and Logistics Delivery, Port Moresby](https://unjobs.org/vacancies/1797483680447) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [RF Infrastructure Specialist (French speaker), Barcelona, Spain](https://unjobs.org/vacancies/1797448286638) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Engineer, Cotabato, Philippines](https://unjobs.org/vacancies/1797397261204) 🆕 | via UNjobs · construction | – | check | 🟢 High |
@@ -150,6 +155,7 @@
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) 🆕 | via ReliefWeb · shelter | 2027-01-08 | 21 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) 🆕 | via ReliefWeb · shelter | 2027-01-10 | 23 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 28 days | 🟡 Medium |
+| [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH Officer (NO-2), FT, #00139409, Kyiv, Ukraine](https://unjobs.org/vacancies/1797440448413) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Engineer](https://unjobs.org/vacancies/1797436904870) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH Engineer, Amman](https://unjobs.org/vacancies/1797379268344) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
