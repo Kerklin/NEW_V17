@@ -18,8 +18,8 @@
     "muted": "2026-12-18T1"
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-17",
-    "muted": "2026-12-18T3"
+    "last_ok": "2026-12-19",
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-19",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-18",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797656463987",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-19",
+   "status": "open"
+  },
   {
    "title": "Shelter Associate, Aleppo, Syria",
    "info": "via UNjobs · construction",
