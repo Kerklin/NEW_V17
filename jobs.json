@@ -6,7 +6,7 @@
     "muted": "2026-12-18T3"
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-19",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Shelter & Settlements and Infrastructure Advisor",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor",
+   "deadline": "2027-01-01",
+   "fit": "High",
+   "found": "2026-12-19",
+   "status": "open"
+  },
+  {
+   "title": "ICT Specialist – Systems Architect",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316",
+   "deadline": "2027-01-07",
+   "fit": "High",
+   "found": "2026-12-19",
+   "status": "open"
+  },
   {
    "title": "Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala",
    "info": "via UNjobs · construction",
