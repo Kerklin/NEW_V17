@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**237 open jobs** · updated 2026-12-20 · checks every 5 minutes · sources working today: 1 of 12 · AI today: 0 of 130 requests
+**238 open jobs** · updated 2026-12-20 · checks every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -156,6 +156,7 @@
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · engineer | 2026-12-31 | 11 days | 🟡 Medium |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 16 days | 🟡 Medium |
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) | via ReliefWeb · shelter | 2027-01-08 | 19 days | 🟡 Medium |
+| [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) 🆕 | via unvacancies · UN-Habitat | 2027-01-10 | 21 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 21 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 26 days | 🟡 Medium |
 | [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
