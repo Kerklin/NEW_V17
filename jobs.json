@@ -18,8 +18,8 @@
     "muted": "2026-12-18T1"
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-19",
-    "muted": "2026-12-20T0"
+    "last_ok": "2026-12-20",
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-19",
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Process Engineer, San José",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797742862582",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-20",
+   "status": "open"
+  },
   {
    "title": "Climate and Housing Specialist",
    "info": "via unvacancies · UN-Habitat",

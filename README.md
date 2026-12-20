@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**238 open jobs** · updated 2026-12-20 · checks every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
+**239 open jobs** · updated 2026-12-20 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -36,6 +36,7 @@
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 70 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 81 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 162 days | 🟢 High |
+| [Senior Process Engineer, San José](https://unjobs.org/vacancies/1797742862582) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Senior Process Engineer, San Jose, California, United States](https://unjobs.org/vacancies/1797704370141) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala](https://unjobs.org/vacancies/1797656463987) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · construction | – | check | 🟢 High |
