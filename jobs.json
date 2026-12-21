@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-19",
-    "muted": "2026-12-19T2"
+    "last_ok": "2026-12-21",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-20",
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-21",
     "muted": ""
    }
   }
@@ -1493,15 +1493,6 @@
    "status": "open"
   },
   {
-   "title": "Engineer – School Rehabilitation",
-   "info": "via ReliefWeb · engineer",
-   "link": "https://reliefweb.int/job/4238413/engineer-school-rehabilitation",
-   "deadline": "2026-11-20",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
    "title": "WASH Engineer - Mindanao (Filipino Nationals Only)",
    "info": "via ReliefWeb · engineer",
    "link": "https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only",
@@ -1533,24 +1524,6 @@
    "info": "via ReliefWeb · engineer",
    "link": "https://reliefweb.int/job/4228835/rwanda-construction-quality-assurance-and-quality-check-engineer-fixed-term",
    "deadline": "2026-12-08",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
-   "title": "Tupande Electrical Maintenance Engineer / Specialist (Fixed-Term)",
-   "info": "via ReliefWeb · engineer",
-   "link": "https://reliefweb.int/job/4226604/tupande-electrical-maintenance-engineer-specialist-fixed-term",
-   "deadline": "2026-11-20",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
-   "title": "Tupande Mechanical Maintenance Engineer / Specialist (Fixed-Term)",
-   "info": "via ReliefWeb · engineer",
-   "link": "https://reliefweb.int/job/4226603/tupande-mechanical-maintenance-engineer-specialist-fixed-term",
-   "deadline": "2026-11-20",
    "fit": "High",
    "found": "2026-11-19",
    "status": "open"
@@ -1745,15 +1718,6 @@
    "status": "open"
   },
   {
-   "title": "Oficial Shelter - Caracas (Personal Nacional)",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4238032/oficial-shelter-caracas-personal-nacional",
-   "deadline": "2026-11-20",
-   "fit": "Medium",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
    "title": "Senior Director, Infrastructure",
    "info": "via ReliefWeb · infrastructure",
    "link": "https://reliefweb.int/job/4238587/senior-director-infrastructure",
@@ -1889,15 +1853,6 @@
    "status": "open"
   },
   {
-   "title": "Senior Facilities Management, Infrastructure & Sustainability Consultant",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-facilities-management-infrastructure-sustainability-consultant-A-288000",
-   "deadline": "2026-11-20",
-   "fit": "Medium",
-   "found": "2026-11-12",
-   "status": "open"
-  },
-  {
    "title": "Operating Engineer, Plant Operations",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/operating-engineer-plant-operations-WB-39324",
@@ -1931,15 +1886,6 @@
    "deadline": "",
    "fit": "High",
    "found": "2026-11-09",
-   "status": "open"
-  },
-  {
-   "title": "Infrastructure Engineering Analyst (Firewall Engineering)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/infrastructure-engineering-analyst-firewall-engineering-WB-39288",
-   "deadline": "2026-11-20",
-   "fit": "High",
-   "found": "2026-11-06",
    "status": "open"
   },
   {
