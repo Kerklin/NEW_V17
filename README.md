@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**235 open jobs** · updated 2026-12-22 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**236 open jobs** · updated 2026-12-22 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [FSL Technical Assistant (Infrastructure Rehabilitation)](https://reliefweb.int/job/4242916/fsl-technical-assistant-infrastructure-rehabilitation) | via ReliefWeb · shelter | 2026-12-22 | 🔴 0 days | 🟢 High |
 | [Project Manager – AICED](https://reliefweb.int/job/4241955/project-manager-aiced) | via ReliefWeb · shelter | 2026-12-23 | 🔴 1 days | 🟢 High |
+| [Quality Assurance/Quality Control Engineer, Freetown](https://unjobs.org/vacancies/1797904861840) 🆕 | via UNjobs · construction | 2026-12-27 | 🔴 5 days | 🟢 High |
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) | via ReliefWeb · shelter | 2026-12-27 | 🔴 5 days | 🟢 High |
 | [ET Consultant (AI Solutions Engineer)](https://unvacancies.org/jobs/e-t-consultant-ai-solutions-engineer-WB-39805) | via unvacancies · engineering | 2026-12-29 | 🔴 7 days | 🟢 High |
 | [Civil / Construction Management Engineer](https://reliefweb.int/job/4242396/civil-construction-management-engineer) | via ReliefWeb · engineer | 2026-12-31 | 9 days | 🟢 High |
