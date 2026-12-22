@@ -19,7 +19,7 @@
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-22",
-    "muted": ""
+    "muted": "2026-12-22T3"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-21",
@@ -52,6 +52,33 @@
   }
  },
  "jobs": [
+  {
+   "title": "Construction Engineer (NO-2), TA (364 days), #00139638, Cox's Bazaar - Bangladesh, APR",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797958857064",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure), Mogadishu",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797948071880",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "title": "Travailleur Horaire Technicien Shelter, Bunia",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797940845849",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
   {
    "title": "Quality Assurance/Quality Control Engineer, Freetown",
    "info": "via UNjobs · construction",

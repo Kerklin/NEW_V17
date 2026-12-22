@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**236 open jobs** · updated 2026-12-22 · checks every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
+**239 open jobs** · updated 2026-12-22 · checks every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -23,6 +23,7 @@
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 15 days | 🟢 High |
 | [Project Manager (Implementation), Mitrovica, Kosovo](https://unjobs.org/vacancies/1797847265238) 🆕 | via UNjobs · construction | 2027-01-07 | 16 days | 🟢 High |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 16 days | 🟢 High |
+| [Project Manager (Infrastructure), Mogadishu](https://unjobs.org/vacancies/1797948071880) 🆕 | via UNjobs · construction | 2027-01-10 | 19 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 19 days | 🟢 High |
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) | via ReliefWeb · construction | 2027-01-13 | 22 days | 🟢 High |
 | [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) | via ReliefWeb · engineer | 2027-01-14 | 23 days | 🟢 High |
@@ -32,6 +33,8 @@
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 68 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 79 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 160 days | 🟢 High |
+| [Construction Engineer (NO-2), TA (364 days), #00139638, Cox's Bazaar - Bangladesh, APR](https://unjobs.org/vacancies/1797958857064) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Travailleur Horaire Technicien Shelter, Bunia](https://unjobs.org/vacancies/1797940845849) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [WASH Officer, Port Moresby](https://unjobs.org/vacancies/1797872460711) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Senior Programme Assistant Engineer ( Shelter and Infrastructure), Nairobi](https://unjobs.org/vacancies/1797847240561) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Project Manager (IP3), Sarajevo](https://unjobs.org/vacancies/1797849486258) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |
