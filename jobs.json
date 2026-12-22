@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,42 @@
   }
  },
  "jobs": [
+  {
+   "title": "WASH Officer, Port Moresby",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797872460711",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "title": "National Project Engineer, Damascus",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797861643420",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Implementation), Mitrovica, Kosovo",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797847265238",
+   "deadline": "2027-01-07",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "title": "Senior Programme Assistant Engineer ( Shelter and Infrastructure), Nairobi",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797847240561",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
   {
    "title": "Microsoft 365 Information Architect – SharePoint & Content Governance",
    "info": "via ReliefWeb · architect",
