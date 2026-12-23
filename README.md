@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**238 open jobs** · updated 2026-12-23 · checks every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
+**240 open jobs** · updated 2026-12-23 · checks every 5 minutes · sources working today: 5 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -17,6 +17,7 @@
 | [Site Engineer (Civil)](https://unvacancies.org/jobs/site-engineer-civil-OPS-5340) | via unvacancies · UNOPS | 2026-12-31 | 8 days | 🟢 High |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 8 days | 🟢 High |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · infrastructure | 2027-01-01 | 9 days | 🟢 High |
+| [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 12 days | 🟢 High |
 | [Consultant – Structural Engineer](https://unvacancies.org/jobs/consultant-structural-engineer-80183957) | via unvacancies · engineering | 2027-01-05 | 13 days | 🟢 High |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 14 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 14 days | 🟢 High |
@@ -151,6 +152,7 @@
 | [Civil Engineer (Water Resources)](https://unvacancies.org/jobs/civil-engineer-water-resources-infrastructure-development-and-management--2602066) | via unvacancies · engineering | – | check | 🟢 High |
 | [WASH Engineer](https://unvacancies.org/jobs/wash-engineer-OPS-5557) | via unvacancies · engineering | 2026-12-23 | 🔴 0 days | 🟡 Medium |
 | [Social Housing Policy and Strategy Consultant](https://reliefweb.int/job/4239800/social-housing-policy-and-strategy-consultant) | via ReliefWeb · shelter | 2026-12-30 | 🔴 7 days | 🟡 Medium |
+| [Civil Engineer QA / QC / OSH Compliance Officer](https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer) 🆕 | via ReliefWeb · shelter | 2026-12-31 | 8 days | 🟡 Medium |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · engineer | 2026-12-31 | 8 days | 🟡 Medium |
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · engineer | 2026-12-31 | 8 days | 🟡 Medium |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 13 days | 🟡 Medium |

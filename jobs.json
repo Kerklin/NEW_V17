@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Civil Engineer QA / QC / OSH Compliance Officer",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "found": "2026-12-23",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager, UNHCR - Livelihood (Alexandria)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
   {
    "title": "Construction Engineer (NO-2), TA (364 days), #00139638, Cox's Bazaar - Bangladesh, APR",
    "info": "via UNjobs · construction",
