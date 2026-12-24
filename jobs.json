@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,60 @@
   }
  },
  "jobs": [
+  {
+   "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant",
+   "deadline": "2027-12-03",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "ET Consultant (AI Engineer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/e-t-consultant-ai-engineer-WB-39941",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "ET Consultant (DevOps Engineer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "Quality Assurance/Quality Control Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/quality-assurance-quality-control-engineer-OPS-5481",
+   "deadline": "2026-12-27",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "National Project Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/national-project-engineer-OM-24719",
+   "deadline": "2027-01-04",
+   "fit": "Medium",
+   "found": "2026-12-24",
+   "status": "open"
+  },
   {
    "title": "VA26P202V01 Project Manager (IP3)",
    "info": "via ReliefWeb · Bosnia and Herzegovina",
