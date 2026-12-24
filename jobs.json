@@ -22,8 +22,8 @@
     "muted": "2026-12-22T3"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-21",
-    "muted": "2026-12-23T0"
+    "last_ok": "2026-12-24",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-20",
@@ -46,12 +46,21 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    }
   }
  },
  "jobs": [
+  {
+   "title": "VA26P202V01 Project Manager (IP3)",
+   "info": "via ReliefWeb · Bosnia and Herzegovina",
+   "link": "https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
   {
    "title": "Civil Engineer QA / QC / OSH Compliance Officer",
    "info": "via ReliefWeb · shelter",
@@ -1592,15 +1601,6 @@
    "status": "open"
   },
   {
-   "title": "Release Train Engineer",
-   "info": "via ReliefWeb · engineer",
-   "link": "https://reliefweb.int/job/4238504/release-train-engineer",
-   "deadline": "2026-11-23",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
    "title": "WASH Engineer - Mindanao (Filipino Nationals Only)",
    "info": "via ReliefWeb · engineer",
    "link": "https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only",
@@ -1799,15 +1799,6 @@
    "status": "open"
   },
   {
-   "title": "Construction Management Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-5251",
-   "deadline": "2026-11-23",
-   "fit": "High",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
    "title": "Housing Counseling Program Manager",
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4238191/housing-counseling-program-manager",
@@ -1965,15 +1956,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/operating-engineer-plant-operations-WB-39324",
    "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-11",
-   "status": "open"
-  },
-  {
-   "title": "Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/engineer-N-288009",
-   "deadline": "2026-11-23",
    "fit": "High",
    "found": "2026-11-11",
    "status": "open"
