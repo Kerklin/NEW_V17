@@ -18,8 +18,8 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-22",
-    "muted": "2026-12-22T3"
+    "last_ok": "2026-12-25",
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-24",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-25",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,60 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior IT Security Engineer (Cloud & Infrastructure)",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4243798/senior-it-security-engineer-cloud-infrastructure",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "found": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "title": "Shelter & Settlements and Infrastructure Advisor",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798111600419",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "title": "Construction Officer, Managua",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088548707",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "title": "Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088547078",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "title": "Senior / Staff Structural Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088471149",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-25",
+   "status": "open"
+  },
+  {
+   "title": "R&D Test Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088470732",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-25",
+   "status": "open"
+  },
   {
    "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
    "info": "via ReliefWeb · construction",
@@ -1603,15 +1657,6 @@
   {
    "title": "Construction Management Engineer",
    "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-5298",
-   "deadline": "2026-11-24",
-   "fit": "High",
-   "found": "2026-11-20",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Engineer",
-   "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-5275",
    "deadline": "2026-11-25",
    "fit": "High",
@@ -1880,15 +1925,6 @@
    "status": "open"
   },
   {
-   "title": "Deputy Project Manager",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/deputy-project-manager-OPS-5217",
-   "deadline": "2026-11-24",
-   "fit": "High",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
    "title": "Advisor, Financial Systems & Digital Infrastructure",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/advisor-financial-systems-digital-infrastructure-OPS-5172",
@@ -2012,15 +2048,6 @@
    "deadline": "2026-11-25",
    "fit": "High",
    "found": "2026-11-11",
-   "status": "open"
-  },
-  {
-   "title": "Design Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/design-engineer-OPS-5053",
-   "deadline": "2026-11-24",
-   "fit": "High",
-   "found": "2026-11-10",
    "status": "open"
   },
   {
