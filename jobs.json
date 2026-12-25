@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-25",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-25",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Project Manager",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-OPS-5588",
+   "deadline": "2026-12-29",
+   "fit": "High",
+   "found": "2026-12-25",
+   "status": "open"
+  },
   {
    "title": "Senior IT Security Engineer (Cloud & Infrastructure)",
    "info": "via ReliefWeb · engineer",
