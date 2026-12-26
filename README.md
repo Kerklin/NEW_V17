@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**253 open jobs** · updated 2026-12-26 · checks every 5 minutes · sources working today: 5 of 12 · AI today: 0 of 130 requests
+**268 open jobs** · updated 2026-12-26 · checks every 5 minutes · sources working today: 5 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -40,6 +40,14 @@
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 75 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 156 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) 🆕 | via ReliefWeb · construction | 2027-12-03 | 342 days | 🟢 High |
+| [Senior/Staff Project Manager, San Jose](https://unjobs.org/vacancies/1798280561429) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior/Staff Project Engineer, San José](https://unjobs.org/vacancies/1798280561185) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior/Staff Compliance Engineer, San José](https://unjobs.org/vacancies/1798280560681) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior/Staff Mechanical Engineer, TPV Hardware & Manufacturing, Sunnyvale, United States](https://unjobs.org/vacancies/1798280560918) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior TPV Process Development Engineer, Sunnyvale, United States](https://unjobs.org/vacancies/1798280560264) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior Mechanical Design Engineer, Tooling & Factory Equipment, San Jose](https://unjobs.org/vacancies/1798280557663) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior / Staff Turbomachinery Systems Engineer, San José](https://unjobs.org/vacancies/1798280560005) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior Manufacturing & NPI Engineer, Saint Mary's, United States](https://unjobs.org/vacancies/1798280557383) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Facilities Coordination Officer, Doha](https://unjobs.org/vacancies/1798174877498) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Shelter & Settlements and Infrastructure Advisor](https://unjobs.org/vacancies/1798111600419) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · construction | – | check | 🟢 High |
@@ -172,6 +180,7 @@
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) | via unvacancies · UN-Habitat | 2027-01-10 | 15 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 15 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 20 days | 🟡 Medium |
+| [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based](https://unjobs.org/vacancies/1798280556053) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Construction Officer, Managua](https://unjobs.org/vacancies/1798088548707) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [National Project Engineer, Damascus](https://unjobs.org/vacancies/1797861643420) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) | via UNjobs · construction | – | check | 🟡 Medium |
@@ -253,6 +262,12 @@
 | [Shelter and WaSH Officer Yemen Hodeidah (National)](https://unjobs.org/vacancies/1791109153601) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Wash & Shelter Coordinator CAR Bouar](https://unjobs.org/vacancies/1791109150945) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Consultant - Field Engineer (STRONG), Banjul](https://unjobs.org/vacancies/1791108068911) | via UNjobs · construction | – | check | 🟡 Medium |
+| [Senior / Staff Structural Engineer, San José](https://unjobs.org/vacancies/1798280559748) 🆕 | via UNjobs · construction | – | check | ⚪ Low |
+| [Senior Manufacturing Engineer - Component Manufacturing, San Jose](https://unjobs.org/vacancies/1798280557134) 🆕 | via UNjobs · construction | – | check | ⚪ Low |
+| [Senior / Staff Mechanical Engineer, San José](https://unjobs.org/vacancies/1798280559247) 🆕 | via UNjobs · construction | – | check | ⚪ Low |
+| [R&D Test Engineer, San José](https://unjobs.org/vacancies/1798280556624) 🆕 | via UNjobs · construction | – | check | ⚪ Low |
+| [Senior Process Engineer, San José](https://unjobs.org/vacancies/1798280558998) 🆕 | via UNjobs · construction | – | check | ⚪ Low |
+| [Projects Control Engineer, San José](https://unjobs.org/vacancies/1798280556338) 🆕 | via UNjobs · construction | – | check | ⚪ Low |
 | [Process Engineer, Burnaby, Canada](https://unjobs.org/vacancies/1796878856771) | via UNjobs · construction | – | check | ⚪ Low |
 | [Senior / Staff Mechanical Engineer, San Jose](https://unjobs.org/vacancies/1795064466232) | via UNjobs · construction | – | check | ⚪ Low |
 | [Field Engineer COFAREADY, Koror](https://unjobs.org/vacancies/1791748932642) | via UNjobs · construction | – | check | ⚪ Low |
