@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Facilities Coordination Officer, Doha",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798174877498",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-26",
+   "status": "open"
+  },
   {
    "title": "Project Manager",
    "info": "via unvacancies · UNOPS",
@@ -1664,24 +1673,6 @@
    "status": "open"
   },
   {
-   "title": "Construction Management Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-5275",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-20",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Associate Engineer-Retainer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5084",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-20",
-   "status": "open"
-  },
-  {
    "title": "WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)",
    "info": "via ReliefWeb · infrastructure",
    "link": "https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd",
@@ -1862,15 +1853,6 @@
    "status": "open"
   },
   {
-   "title": "Consultancy Services for the Technical Supervision of the Construction of 15 Blocks (60 Units) of VIP Latrines in Schools in West Pokot County",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4238728/consultancy-services-technical-supervision-construction-15-blocks-60-units-vip-latrines-schools-west-pokot-county",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
    "title": "Programme Manager Ukraine",
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4238714/programme-manager-ukraine",
@@ -1921,15 +1903,6 @@
    "link": "https://reliefweb.int/job/4238139/consortium-project-manager-colombia-bogota",
    "deadline": "2026-11-29",
    "fit": "Medium",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
-   "title": "Senior Director, Infrastructure",
-   "info": "via ReliefWeb · infrastructure",
-   "link": "https://reliefweb.int/job/4238587/senior-director-infrastructure",
-   "deadline": "2026-11-25",
-   "fit": "High",
    "found": "2026-11-18",
    "status": "open"
   },
@@ -2033,48 +2006,12 @@
    "status": "open"
   },
   {
-   "title": "Senior Investment Officer, Infrastructure, the Caribbean Region",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-investment-officer-infrastructure-the-caribbean-region-WB-39419",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-14",
-   "status": "open"
-  },
-  {
-   "title": "Senior Director, Infrastructure",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-director-infrastructure-OPS-5070",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-12",
-   "status": "open"
-  },
-  {
-   "title": "Operating Engineer, Plant Operations",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/operating-engineer-plant-operations-WB-39324",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-11",
-   "status": "open"
-  },
-  {
    "title": "National Individual Consultancy- to support IPA 2020 project rehabilitation activities, Sarajevo, Bosnia and Herzegovina",
    "info": "via UNjobs · Bosnia and Herzegovina",
    "link": "https://unjobs.org/vacancies/1794157239920",
    "deadline": "",
    "fit": "High",
    "found": "2026-11-09",
-   "status": "open"
-  },
-  {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5117",
-   "deadline": "2026-11-25",
-   "fit": "Medium",
-   "found": "2026-11-06",
    "status": "open"
   },
   {
@@ -2096,15 +2033,6 @@
    "status": "open"
   },
   {
-   "title": "Civil Engineer, Bishkek",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793887285422",
-   "deadline": "2026-11-25",
-   "fit": "Medium",
-   "found": "2026-11-05",
-   "status": "open"
-  },
-  {
    "title": "Project Officer - Infrastructure, Adamawa, Nigeria",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793854868387",
@@ -2119,15 +2047,6 @@
    "link": "https://unjobs.org/vacancies/1793854860216",
    "deadline": "",
    "fit": "Medium",
-   "found": "2026-11-05",
-   "status": "open"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5027",
-   "deadline": "2026-11-25",
-   "fit": "High",
    "found": "2026-11-05",
    "status": "open"
   },
