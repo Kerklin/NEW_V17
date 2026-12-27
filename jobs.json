@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-24",
-    "muted": "2026-12-26T2"
+    "last_ok": "2026-12-27",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-25",
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "muted": ""
    },
    "unvacancies · UNOPS": {
