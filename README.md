@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**265 open jobs** · updated 2026-12-29 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**268 open jobs** · updated 2026-12-29 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -37,6 +37,8 @@
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 72 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 153 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 339 days | 🟢 High |
+| [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Senior/Staff Project Manager, San Jose](https://unjobs.org/vacancies/1798280561429) | via UNjobs · construction | – | check | 🟢 High |
 | [Senior/Staff Project Engineer, San José](https://unjobs.org/vacancies/1798280561185) | via UNjobs · construction | – | check | 🟢 High |
 | [Senior/Staff Compliance Engineer, San José](https://unjobs.org/vacancies/1798280560681) | via UNjobs · construction | – | check | 🟢 High |
@@ -171,6 +173,7 @@
 | [Civil Engineer QA / QC / OSH Compliance Officer](https://reliefweb.int/job/4244022/civil-engineer-qa-qc-osh-compliance-officer) | via ReliefWeb · shelter | 2026-12-31 | 🔴 2 days | 🟡 Medium |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure](https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure) | via ReliefWeb · engineer | 2026-12-31 | 🔴 2 days | 🟡 Medium |
 | [Facilities Management Assistant](https://reliefweb.int/job/4242403/facilities-management-assistant) | via ReliefWeb · engineer | 2026-12-31 | 🔴 2 days | 🟡 Medium |
+| [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) 🆕 | via UNjobs · construction | 2027-01-02 | 🔴 4 days | 🟡 Medium |
 | [National Project Engineer](https://unvacancies.org/jobs/national-project-engineer-OM-24719) | via unvacancies · engineering | 2027-01-04 | 🔴 6 days | 🟡 Medium |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 🔴 7 days | 🟡 Medium |
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) | via ReliefWeb · shelter | 2027-01-08 | 10 days | 🟡 Medium |

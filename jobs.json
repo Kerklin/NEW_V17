@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,33 @@
   }
  },
  "jobs": [
+  {
+   "title": "Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet \"Water for Guinea, Phase 3\" a Boffa, CSD, Conakry",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798477245376",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-29",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure), Kyiv",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798473666288",
+   "deadline": "2027-01-02",
+   "fit": "Medium",
+   "found": "2026-12-29",
+   "status": "open"
+  },
+  {
+   "title": "Infrastructure Project Manager, Australia",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798434190589",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-29",
+   "status": "open"
+  },
   {
    "title": "Senior/Staff Project Manager, San Jose",
    "info": "via UNjobs · construction",
