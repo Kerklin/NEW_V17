@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Civil Engineer, Jacmel, Haiti",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798581670253",
+   "deadline": "2027-01-03",
+   "fit": "High",
+   "found": "2026-12-30",
+   "status": "open"
+  },
   {
    "title": "Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet \"Water for Guinea, Phase 3\" a Boffa, CSD, Conakry",
    "info": "via UNjobs · construction",

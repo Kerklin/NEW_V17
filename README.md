@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**266 open jobs** · updated 2026-12-30 · checks every 5 minutes · sources working today: 1 of 12 · AI today: 0 of 130 requests
+**267 open jobs** · updated 2026-12-30 · checks every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -14,6 +14,7 @@
 | [Site Engineer (Civil)](https://unvacancies.org/jobs/site-engineer-civil-OPS-5340) | via unvacancies · UNOPS | 2026-12-31 | 🔴 1 days | 🟢 High |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 🔴 1 days | 🟢 High |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · infrastructure | 2027-01-01 | 🔴 2 days | 🟢 High |
+| [Civil Engineer, Jacmel, Haiti](https://unjobs.org/vacancies/1798581670253) 🆕 | via UNjobs · construction | 2027-01-03 | 🔴 4 days | 🟢 High |
 | [ET Consultant (AI Engineer)](https://unvacancies.org/jobs/e-t-consultant-ai-engineer-WB-39941) | via unvacancies · engineering | 2027-01-04 | 🔴 5 days | 🟢 High |
 | [ET Consultant (DevOps Engineer)](https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914) | via unvacancies · engineering | 2027-01-04 | 🔴 5 days | 🟢 High |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) | via ReliefWeb · shelter | 2027-01-04 | 🔴 5 days | 🟢 High |
