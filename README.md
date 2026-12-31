@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**273 open jobs** · updated 2026-12-31 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**275 open jobs** · updated 2026-12-31 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -20,6 +20,7 @@
 | [ET Consultant (DevOps Engineer)](https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914) | via unvacancies · engineering | 2027-01-04 | 🔴 4 days | 🟢 High |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) | via ReliefWeb · shelter | 2027-01-04 | 🔴 4 days | 🟢 High |
 | [Consultant – Structural Engineer](https://unvacancies.org/jobs/consultant-structural-engineer-80183957) | via unvacancies · engineering | 2027-01-05 | 🔴 5 days | 🟢 High |
+| [Education Construction Consultant, 12 Months, Office Based (Open for International Candidates Only)](https://unvacancies.org/jobs/education-construction-consultant-12-months-office-based-port-vila-vanuatu-open-for-international-ca-F-597852) 🆕 | via unvacancies · engineering | 2027-01-06 | 🔴 6 days | 🟢 High |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 🔴 6 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 🔴 6 days | 🟢 High |
 | [Project Manager (Implementation), Mitrovica, Kosovo](https://unjobs.org/vacancies/1797847265238) | via UNjobs · construction | 2027-01-07 | 🔴 7 days | 🟢 High |
@@ -183,6 +184,7 @@
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) | via ReliefWeb · shelter | 2027-01-08 | 8 days | 🟡 Medium |
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) | via unvacancies · UN-Habitat | 2027-01-10 | 10 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 10 days | 🟡 Medium |
+| [Senior Renewable Energy Engineer (Previous applicants are encouraged to reapply)](https://unvacancies.org/jobs/senior-renewable-energy-engineer-previous-applicants-are-encouraged-to-reapply-A-291107) 🆕 | via unvacancies · engineering | 2027-01-13 | 13 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 15 days | 🟡 Medium |
 | [Client Service Officer – Sewing and Garment Construction](https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction) 🆕 | via ReliefWeb · construction | 2027-01-25 | 25 days | 🟡 Medium |
 | [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based](https://unjobs.org/vacancies/1798280556053) | via UNjobs · construction | – | check | 🟡 Medium |
