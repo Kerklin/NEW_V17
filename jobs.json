@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": "2026-12-30T3"
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2026-12-31",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,69 @@
   }
  },
  "jobs": [
+  {
+   "title": "Project Manager / Team Leader",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4244833/project-manager-team-leader",
+   "deadline": "2027-03-31",
+   "fit": "High",
+   "found": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "title": "Senior Wash Infrastructure Engineer",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer",
+   "deadline": "2027-03-31",
+   "fit": "High",
+   "found": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "title": "Civil Site Engineer (Solid Waste Management Works and Facilities)",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4244742/civil-site-engineer-solid-waste-management-works-and-facilities",
+   "deadline": "2027-01-04",
+   "fit": "Medium",
+   "found": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "title": "Client Service Officer – Sewing and Garment Construction",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction",
+   "deadline": "2027-01-25",
+   "fit": "Medium",
+   "found": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "title": "Social Infrastructure Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824",
+   "deadline": "2027-01-12",
+   "fit": "High",
+   "found": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "title": "Architect",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/architect-OPS-5604",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-31",
+   "status": "open"
+  },
+  {
+   "title": "National Technical Engineer / Energy Efficiency and Renewable Energy Specialist",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/national-technical-engineer-energy-efficiency-and-renewable-energy-specialist-OM-24743",
+   "deadline": "2027-01-06",
+   "fit": "Medium",
+   "found": "2026-12-31",
+   "status": "open"
+  },
   {
    "title": "Civil Engineer, Jacmel, Haiti",
    "info": "via UNjobs · construction",
@@ -1538,30 +1601,12 @@
    "status": "open"
   },
   {
-   "title": "Project Manager (Transactional)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/project-manager-transactional-OPS-5328",
-   "deadline": "2026-11-30",
-   "fit": "High",
-   "found": "2026-11-25",
-   "status": "open"
-  },
-  {
    "title": "Senior Project Manager (Infrastructure)",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5248",
    "deadline": "2026-12-09",
    "fit": "Medium",
    "found": "2026-11-25",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Lead Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/construction-management-lead-engineer-OPS-5033",
-   "deadline": "2026-11-30",
-   "fit": "High",
-   "found": "2026-11-23",
    "status": "open"
   },
   {
@@ -1805,15 +1850,6 @@
    "deadline": "2026-12-15",
    "fit": "High",
    "found": "2026-11-19",
-   "status": "open"
-  },
-  {
-   "title": "Humanitarian Mine Action Project Manager (Programme Manager)",
-   "info": "via ReliefWeb · infrastructure",
-   "link": "https://reliefweb.int/job/4238862/humanitarian-mine-action-project-manager-programme-manager",
-   "deadline": "2026-11-30",
-   "fit": "Medium",
-   "found": "2026-11-18",
    "status": "open"
   },
   {
