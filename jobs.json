@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-31",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "IG Senior Quality Assurance Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/senior-quality-assurance-engineer-36834058",
+   "deadline": "2027-01-30",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
   {
    "title": "Education Construction Consultant, 12 Months, Office Based (Open for International Candidates Only)",
    "info": "via unvacancies · engineering",
@@ -1529,15 +1538,6 @@
    "status": "open"
   },
   {
-   "title": "Procurement and Contract Management Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/procurement-and-contract-management-engineer-OPS-5336",
-   "deadline": "2026-12-01",
-   "fit": "High",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
    "title": "ET Consultant, Investment Analyst, Infrastructure",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/e-t-consultant-investment-analyst-infrastructure-panama-WB-39616",
@@ -1884,15 +1884,6 @@
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4238191/housing-counseling-program-manager",
    "deadline": "2027-01-31",
-   "fit": "High",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
-   "title": "Advisor, Financial Systems & Digital Infrastructure",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/advisor-financial-systems-digital-infrastructure-OPS-5172",
-   "deadline": "2026-12-01",
    "fit": "High",
    "found": "2026-11-18",
    "status": "open"
