@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-30",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-30",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,114 @@
   }
  },
  "jobs": [
+  {
+   "title": "Lead Project Engineer – Oxy-Combustion, Brisbane, CA, United States",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798779650440",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Lead Project Engineer – Microgrid, Brisbane, CA, United States",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798779650204",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Technical Project Manager - Rankine, Brisbane, CA, United States",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798779649887",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Shelter Operations Consultant, Aleppo, Syria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798718440325",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Senior Renewable Energy Engineer, Amman",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798696850632",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Education Construction Consultant, Port Vila, Vanuatu",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798693430652",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager / Team Leader, Juba",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798693323662",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Senior Wash Infrastructure Engineer, Juba",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798693321942",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Shelter Officer, Gaza",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798650043014",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "International School WASH Consultant, Port Moresby",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798650052021",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Engineer, Kyiv",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798646497294",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2027-01-01",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Specialist (Technical Advisory), Ankara",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798632060888",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2027-01-01",
+   "status": "open"
+  },
   {
    "title": "Mechanical Engineer – Solid Waste Management",
    "info": "via ReliefWeb · infrastructure",

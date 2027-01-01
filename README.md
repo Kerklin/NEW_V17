@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**271 open jobs** · updated 2027-01-01 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
+**283 open jobs** · updated 2027-01-01 · checks every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -38,6 +38,12 @@
 | [Senior Wash Infrastructure Engineer](https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer) 🆕 | via ReliefWeb · construction | 2027-03-31 | 89 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 150 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 336 days | 🟢 High |
+| [Lead Project Engineer – Oxy-Combustion, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650440) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Lead Project Engineer – Microgrid, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650204) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Technical Project Manager - Rankine, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779649887) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Education Construction Consultant, Port Vila, Vanuatu](https://unjobs.org/vacancies/1798693430652) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Project Manager / Team Leader, Juba](https://unjobs.org/vacancies/1798693323662) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior Wash Infrastructure Engineer, Juba](https://unjobs.org/vacancies/1798693321942) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) | via UNjobs · construction | – | check | 🟢 High |
 | [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) | via UNjobs · construction | – | check | 🟢 High |
 | [Senior/Staff Project Manager, San Jose](https://unjobs.org/vacancies/1798280561429) | via UNjobs · construction | – | check | 🟢 High |
@@ -183,6 +189,12 @@
 | [Senior Renewable Energy Engineer (Previous applicants are encouraged to reapply)](https://unvacancies.org/jobs/senior-renewable-energy-engineer-previous-applicants-are-encouraged-to-reapply-A-291107) 🆕 | via unvacancies · engineering | 2027-01-13 | 12 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 14 days | 🟡 Medium |
 | [Client Service Officer – Sewing and Garment Construction](https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction) 🆕 | via ReliefWeb · construction | 2027-01-25 | 24 days | 🟡 Medium |
+| [Shelter Operations Consultant, Aleppo, Syria](https://unjobs.org/vacancies/1798718440325) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1798696850632) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Shelter Officer, Gaza](https://unjobs.org/vacancies/1798650043014) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [International School WASH Consultant, Port Moresby](https://unjobs.org/vacancies/1798650052021) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Engineer, Kyiv](https://unjobs.org/vacancies/1798646497294) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Construction Management Specialist (Technical Advisory), Ankara](https://unjobs.org/vacancies/1798632060888) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based](https://unjobs.org/vacancies/1798280556053) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Construction Officer, Managua](https://unjobs.org/vacancies/1798088548707) | via UNjobs · construction | – | check | 🟡 Medium |
 | [National Project Engineer, Damascus](https://unjobs.org/vacancies/1797861643420) | via UNjobs · construction | – | check | 🟡 Medium |
