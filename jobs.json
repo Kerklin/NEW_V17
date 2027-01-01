@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-27",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Housing Rights and Community Expert",
+   "info": "via unvacancies · UN-Habitat",
+   "link": "https://unvacancies.org/jobs/senior-housing-rights-and-community-expert-t-290816",
+   "deadline": "2027-01-06",
+   "fit": "High",
+   "found": "2027-01-01",
+   "status": "open"
+  },
   {
    "title": "Lead Project Engineer – Oxy-Combustion, Brisbane, CA, United States",
    "info": "via UNjobs · construction",

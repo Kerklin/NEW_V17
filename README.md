@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**283 open jobs** · updated 2027-01-01 · checks every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
+**284 open jobs** · updated 2027-01-01 · checks every 5 minutes · sources working today: 8 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -15,6 +15,7 @@
 | [ET Consultant (DevOps Engineer)](https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914) | via unvacancies · engineering | 2027-01-04 | 🔴 3 days | 🟢 High |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) | via ReliefWeb · shelter | 2027-01-04 | 🔴 3 days | 🟢 High |
 | [Consultant – Structural Engineer](https://unvacancies.org/jobs/consultant-structural-engineer-80183957) | via unvacancies · engineering | 2027-01-05 | 🔴 4 days | 🟢 High |
+| [Senior Housing Rights and Community Expert](https://unvacancies.org/jobs/senior-housing-rights-and-community-expert-t-290816) 🆕 | via unvacancies · UN-Habitat | 2027-01-06 | 🔴 5 days | 🟢 High |
 | [Education Construction Consultant, 12 Months, Office Based (Open for International Candidates Only)](https://unvacancies.org/jobs/education-construction-consultant-12-months-office-based-port-vila-vanuatu-open-for-international-ca-F-597852) 🆕 | via unvacancies · engineering | 2027-01-06 | 🔴 5 days | 🟢 High |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 🔴 5 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 🔴 5 days | 🟢 High |
