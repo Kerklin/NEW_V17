@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**268 open jobs** · updated 2027-01-01 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**271 open jobs** · updated 2027-01-01 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -33,6 +33,7 @@
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 58 days | 🟢 High |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 58 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 69 days | 🟢 High |
+| [AFGHANISTAN - Head of WASH Department (F/M) -KABUL](https://reliefweb.int/job/4244653/afghanistan-head-wash-department-fm-kabul) 🆕 | via ReliefWeb · infrastructure | 2027-03-18 | 76 days | 🟢 High |
 | [Project Manager / Team Leader](https://reliefweb.int/job/4244833/project-manager-team-leader) 🆕 | via ReliefWeb · construction | 2027-03-31 | 89 days | 🟢 High |
 | [Senior Wash Infrastructure Engineer](https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer) 🆕 | via ReliefWeb · construction | 2027-03-31 | 89 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 150 days | 🟢 High |
@@ -170,11 +171,13 @@
 | [Oversight & Quality Assurance Engineer](https://unjobs.org/vacancies/1791345734719) | via UNjobs · construction | – | check | 🟢 High |
 | [Civil Engineer (Water Resources)](https://unvacancies.org/jobs/civil-engineer-water-resources-infrastructure-development-and-management--2602066) | via unvacancies · engineering | – | check | 🟢 High |
 | [Project Manager (Infrastructure), Kyiv](https://unjobs.org/vacancies/1798473666288) | via UNjobs · construction | 2027-01-02 | 🔴 1 days | 🟡 Medium |
+| [Mechanical Engineer – Solid Waste Management](https://reliefweb.int/job/4244743/mechanical-engineer-solid-waste-management) 🆕 | via ReliefWeb · infrastructure | 2027-01-04 | 🔴 3 days | 🟡 Medium |
 | [Civil Site Engineer (Solid Waste Management Works and Facilities)](https://reliefweb.int/job/4244742/civil-site-engineer-solid-waste-management-works-and-facilities) 🆕 | via ReliefWeb · construction | 2027-01-04 | 🔴 3 days | 🟡 Medium |
 | [National Project Engineer](https://unvacancies.org/jobs/national-project-engineer-OM-24719) | via unvacancies · engineering | 2027-01-04 | 🔴 3 days | 🟡 Medium |
 | [Housing, Land and Property Technical Working Group Coordinator Syria Damascus](https://reliefweb.int/job/4242763/housing-land-and-property-technical-working-group-coordinator-syria-damascus) | via ReliefWeb · shelter | 2027-01-05 | 🔴 4 days | 🟡 Medium |
 | [National Technical Engineer / Energy Efficiency and Renewable Energy Specialist](https://unvacancies.org/jobs/national-technical-engineer-energy-efficiency-and-renewable-energy-specialist-OM-24743) 🆕 | via unvacancies · engineering | 2027-01-06 | 🔴 5 days | 🟡 Medium |
 | [National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT](https://reliefweb.int/job/4243238/national-and-international-call-tender-supply-wash-water-supply-equipment-and-materials-8-lots-ndjamena-chad-ref-sisudshf4172nict) | via ReliefWeb · shelter | 2027-01-08 | 🔴 7 days | 🟡 Medium |
+| [Rehabilitation Senior Technical Officer - Venezuela](https://reliefweb.int/job/4244641/rehabilitation-senior-technical-officer-venezuela) 🆕 | via ReliefWeb · infrastructure | 2027-01-09 | 8 days | 🟡 Medium |
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) | via unvacancies · UN-Habitat | 2027-01-10 | 9 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 9 days | 🟡 Medium |
 | [Senior Renewable Energy Engineer (Previous applicants are encouraged to reapply)](https://unvacancies.org/jobs/senior-renewable-energy-engineer-previous-applicants-are-encouraged-to-reapply-A-291107) 🆕 | via unvacancies · engineering | 2027-01-13 | 12 days | 🟡 Medium |
