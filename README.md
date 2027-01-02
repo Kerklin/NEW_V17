@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**283 open jobs** · updated 2027-01-02 · checks every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**284 open jobs** · updated 2027-01-02 · checks every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Detailed fit scores, reasons and application packs are emailed privately and are not shown here.
 
@@ -38,6 +38,7 @@
 | [Senior Wash Infrastructure Engineer](https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer) 🆕 | via ReliefWeb · construction | 2027-03-31 | 88 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 149 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 335 days | 🟢 High |
+| [PROJECT MANAGER - WASH, Rhino Camp, Uganda](https://unjobs.org/vacancies/1798829509060) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Lead Project Engineer – Oxy-Combustion, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650440) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Lead Project Engineer – Microgrid, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779650204) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Technical Project Manager - Rankine, Brisbane, CA, United States](https://unjobs.org/vacancies/1798779649887) 🆕 | via UNjobs · construction | – | check | 🟢 High |

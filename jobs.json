@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2027-01-01",
+    "last_ok": "2027-01-02",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2027-01-01",
+    "last_ok": "2027-01-02",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "PROJECT MANAGER - WASH, Rhino Camp, Uganda",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798829509060",
+   "deadline": "",
+   "fit": "High",
+   "found": "2027-01-02",
+   "status": "open"
+  },
   {
    "title": "Senior Housing Rights and Community Expert",
    "info": "via unvacancies · UN-Habitat",
